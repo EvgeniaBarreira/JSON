@@ -32,7 +32,7 @@ main {
     max-width: calc(100% - 2rem);
     margin-left: 1rem;
     margin-right: auto;
-    background-color: #fde7a4;
+    background-color: #f2f2f2;
     padding: 2rem;
     border-radius: 0.5rem;
 }
@@ -46,11 +46,3 @@ main {
     height: auto;
 }
 
-a {
-    color: #000080 !important;
-}
-
-a:hover,
-a:focus {
-    color: #001f4d !important;
-}
