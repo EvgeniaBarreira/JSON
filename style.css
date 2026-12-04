@@ -41,6 +41,10 @@ main {
     margin-bottom: 2rem;
 }
 
+.saa-container {
+    background-color: #d9ecff;
+}
+
 #vastaus img {
     max-width: 100%;
     height: auto;
