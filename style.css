@@ -1,0 +1,47 @@
+body {
+    background-color: hsl(0, 0%, 100%);
+}
+
+.navbar-custom {
+    background-color: #5f6368;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #ffffff;
+}
+
+.navbar-custom .nav-link {
+    margin: 0 0.25rem;
+    border-radius: 0.25rem;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link:focus,
+.navbar-custom .nav-link.active {
+    background-color: #474a4d;
+    color: #ffffff;
+}
+
+main {
+    padding: 2rem 1rem 0 2rem;
+}
+
+.container.json-container {
+    width: 614px;
+    max-width: calc(100% - 2rem);
+    margin-left: 1rem;
+    margin-right: auto;
+    background-color: #fde7a4;
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+
+.container.json-container h1 {
+    margin-bottom: 2rem;
+}
+
+#vastaus img {
+    max-width: 100%;
+    height: auto;
+}
