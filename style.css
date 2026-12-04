@@ -45,3 +45,7 @@ main {
     max-width: 100%;
     height: auto;
 }
+
+a {
+    color: #0056b3;
+}
