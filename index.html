@@ -74,11 +74,13 @@
             // Funktio, joka näyttää JSON-tiedot verkkosivulla
             function kerro(obj) {
                 // // Rakennetaan HTML-sisältö muuttujaan
-                let tiedot = "<h1>" + obj.otsikko + "</h1><br>" + obj.kuvaus + "<br><hr>"
-                    + "<p><img src='" + obj.kuva + "' alt='Kuva aiheesta ' + "'></p>";
+                let tiedot = "<h1>" + obj.otsikko + "</h1><br>" 
+                    + obj.kuvaus + "<br><hr>"
+                    + "<p><img src='" + obj.kuva + "' alt='" + obj.otsikko + "'></p>";
 
-                    // Näytetään opintojakson tiedot
-                    + "<center><h2>" + "Opintojakso" + "</h2>" + "Nimi: " + obj.opintojakso.nimi + "<br>"
+                 // Näytetään opintojakson tiedot
+                tiedot += "<center><h2>" + "Opintojakso" + "</h2>" 
+                    + "Nimi: " + obj.opintojakso.nimi + "<br>"
                     + "Tunnus: " + obj.opintojakso.tunnus + "<br>"
                     + "Opintopisteet: " + obj.opintojakso.opintopisteet + "<br></center>";
 
