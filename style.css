@@ -47,6 +47,6 @@ main {
 }
 
 a {
-    color: #002244;
+    color: #002244 !important;
     text-decoration: underline;
 }
